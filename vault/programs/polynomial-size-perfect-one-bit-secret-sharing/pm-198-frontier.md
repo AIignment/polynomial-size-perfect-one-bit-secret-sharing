@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-formalize|Formalize Polynomial-Size Perfect Secret Sharing for General Access Structures in Lean 4]]
 
+### Unlocks
+
+- [[programs/polynomial-size-perfect-one-bit-secret-sharing/frt_bd1955146271|Push the frontier: Polynomial-Size Perfect Secret Sharing for General Access Structures]]
+
 <!-- agihome:end -->
 
 ## Notes

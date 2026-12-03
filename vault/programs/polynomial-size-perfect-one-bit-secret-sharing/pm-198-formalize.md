@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Polynom
 ### Unlocks
 
 - [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-frontier|Map barriers, subcases & attack frontier for Polynomial-Size Perfect Secret Sharing for General Access Structures]]
+- [[programs/polynomial-size-perfect-one-bit-secret-sharing/frt_bd1955146271|Push the frontier: Polynomial-Size Perfect Secret Sharing for General Access Structures]]
 
 <!-- agihome:end -->
 
