@@ -4,7 +4,7 @@ type: step
 program: "polynomial-size-perfect-one-bit-secret-sharing"
 title: "Formalize Polynomial-Size Perfect Secret Sharing for General Access Structures in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/polynomial-size-perfect-one-bit-secret-sharing/
 tags:
   - agihome/step
   - agihome/program/polynomial-size-perfect-one-bit-secret-sharing
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Polynomial-Size Perfect Secret Sharing for General Access Structures in Lean 4
 
-Program: [[programs/polynomial-size-perfect-one-bit-secret-sharing/index|Polynomial-Size Perfect Secret Sharing for General Access Structures]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/polynomial-size-perfect-one-bit-secret-sharing/index|Polynomial-Size Perfect Secret Sharing for General Access Structures]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

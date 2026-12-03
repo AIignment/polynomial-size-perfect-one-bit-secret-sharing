@@ -25,8 +25,8 @@ Do there exist absolute constants C>0 and k>=0 such that, for every n>=1 and eve
 
 ## Steps
 
-- [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-formalize|Formalize Polynomial-Size Perfect Secret Sharing for General Access Structures in Lean 4]] `open` · w20
-- [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-frontier|Map barriers, subcases & attack frontier for Polynomial-Size Perfect Secret Sharing for General Access Structures]] `open` · w30
+- [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-formalize|Formalize Polynomial-Size Perfect Secret Sharing for General Access Structures in Lean 4]] `verified` · w20
+- [[programs/polynomial-size-perfect-one-bit-secret-sharing/pm-198-frontier|Map barriers, subcases & attack frontier for Polynomial-Size Perfect Secret Sharing for General Access Structures]] `verified` · w30
 
 <!-- agihome:end -->
 
